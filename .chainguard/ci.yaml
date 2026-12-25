@@ -1,0 +1,12 @@
+version: 1
+environment:
+  packages: [git, nodejs, npm]
+checks:
+  testproof:
+    network:
+      egress:
+        - registry.npmjs.org
+    script: |
+      set -eu
+      npm ci
+      node .chainguard/testproof.mjs

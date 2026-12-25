@@ -1,0 +1,6 @@
+{
+  "directories": ["src", "lib"],
+  "extensions": [".js", ".jsx", ".mjs", ".cjs"],
+  "testCommand": "npm test",
+  "concurrency": 1
+}

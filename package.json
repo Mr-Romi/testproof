@@ -1,0 +1,10 @@
+{
+  "name": "testproof",
+  "private": true,
+  "type": "module",
+  "devDependencies": { "@stryker-mutator/core": "10.2.0" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node .chainguard/testproof.mjs"
+  }
+}
