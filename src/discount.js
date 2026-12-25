@@ -1,3 +1,4 @@
 export function qualifiesForDiscount(total) {
-  return total >= 100;
+  const minimum = 100;
+  return total >= minimum;
 }

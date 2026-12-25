@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { ranges } from "../.chainguard/ranges.mjs";
+import { ranges } from "../scripts/ranges.mjs";
 
 test("selects only changed nonblank lines", () => {
   assert.deepEqual(ranges("a.js", "a\r\nbb\r\n\r\nc", "@@ -2 +2,2 @@\n@@ -4 +4 @@"),

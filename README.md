@@ -8,7 +8,7 @@ Use Git, Node.js 24 and npm. Run `npm ci` and `npm test`. In a clean checkout wi
 
 ## Reuse
 
-Copy .chainguard into your npm project, merging existing CI settings. Add @stryker-mutator/core 10.2.0 to devDependencies and update your lockfile. Adjust source directories, extensions, test command and concurrency in .chainguard/testproof.json.
+Copy .chainguard and scripts into your npm project, merging existing CI settings. Add @stryker-mutator/core 10.2.0 to devDependencies and update your lockfile. Adjust source directories, extensions, test command and concurrency in scripts/testproof.json.
 
 The runner skips changes without eligible lines. Deleting or emptying a source file blocks the Check. Renames count as deletions and additions. Deleted lines select a nearby remaining line when possible. Blank lines are ignored. The configured score threshold is 100%. Review surviving mutations for equivalent behavior. A pass cannot prove correctness.
 
